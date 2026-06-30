@@ -1,0 +1,1775 @@
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/evidently/analyzers/__init__.py:3: UserWarning: analyzers are deprecated, use metrics instead
+  warnings.warn("analyzers are deprecated, use metrics instead")
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/evidently/model_profile/__init__.py:8: UserWarning: model profiles are deprecated, use metrics instead
+  warnings.warn("model profiles are deprecated, use metrics instead")
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+Fitting 3 folds for each of 24 candidates, totalling 72 fits
+[CV 1/3] END algorithm=auto, n_neighbors=3, weights=uniform;, score=0.954 total time=   0.1s
+[CV 2/3] END algorithm=auto, n_neighbors=3, weights=uniform;, score=0.951 total time=   0.1s
+[CV 3/3] END algorithm=auto, n_neighbors=3, weights=uniform;, score=0.948 total time=   0.0s
+[CV 1/3] END algorithm=auto, n_neighbors=3, weights=distance;, score=0.963 total time=   0.1s
+[CV 2/3] END algorithm=auto, n_neighbors=3, weights=distance;, score=0.961 total time=   0.1s
+[CV 3/3] END algorithm=auto, n_neighbors=3, weights=distance;, score=0.960 total time=   0.1s
+[CV 1/3] END algorithm=auto, n_neighbors=5, weights=uniform;, score=0.932 total time=   0.1s
+[CV 2/3] END algorithm=auto, n_neighbors=5, weights=uniform;, score=0.933 total time=   0.1s
+[CV 3/3] END algorithm=auto, n_neighbors=5, weights=uniform;, score=0.928 total time=   0.1s
+[CV 1/3] END algorithm=auto, n_neighbors=5, weights=distance;, score=0.955 total time=   0.1s
+[CV 2/3] END algorithm=auto, n_neighbors=5, weights=distance;, score=0.953 total time=   0.0s
+[CV 3/3] END algorithm=auto, n_neighbors=5, weights=distance;, score=0.953 total time=   0.1s
+[CV 1/3] END algorithm=auto, n_neighbors=9, weights=uniform;, score=0.903 total time=   0.1s
+[CV 2/3] END algorithm=auto, n_neighbors=9, weights=uniform;, score=0.898 total time=   0.1s
+[CV 3/3] END algorithm=auto, n_neighbors=9, weights=uniform;, score=0.896 total time=   0.1s
+[CV 1/3] END algorithm=auto, n_neighbors=9, weights=distance;, score=0.939 total time=   0.1s
+[CV 2/3] END algorithm=auto, n_neighbors=9, weights=distance;, score=0.939 total time=   0.1s
+[CV 3/3] END algorithm=auto, n_neighbors=9, weights=distance;, score=0.941 total time=   0.1s
+[CV 1/3] END algorithm=ball_tree, n_neighbors=3, weights=uniform;, score=0.954 total time=   0.3s
+[CV 2/3] END algorithm=ball_tree, n_neighbors=3, weights=uniform;, score=0.951 total time=   0.2s
+[CV 3/3] END algorithm=ball_tree, n_neighbors=3, weights=uniform;, score=0.948 total time=   0.2s
+[CV 1/3] END algorithm=ball_tree, n_neighbors=3, weights=distance;, score=0.963 total time=   0.2s
+[CV 2/3] END algorithm=ball_tree, n_neighbors=3, weights=distance;, score=0.961 total time=   0.2s
+[CV 3/3] END algorithm=ball_tree, n_neighbors=3, weights=distance;, score=0.960 total time=   0.2s
+[CV 1/3] END algorithm=ball_tree, n_neighbors=5, weights=uniform;, score=0.932 total time=   0.2s
+[CV 2/3] END algorithm=ball_tree, n_neighbors=5, weights=uniform;, score=0.933 total time=   0.2s
+[CV 3/3] END algorithm=ball_tree, n_neighbors=5, weights=uniform;, score=0.928 total time=   0.2s
+[CV 1/3] END algorithm=ball_tree, n_neighbors=5, weights=distance;, score=0.955 total time=   0.2s
+[CV 2/3] END algorithm=ball_tree, n_neighbors=5, weights=distance;, score=0.953 total time=   0.2s
+[CV 3/3] END algorithm=ball_tree, n_neighbors=5, weights=distance;, score=0.953 total time=   0.2s
+[CV 1/3] END algorithm=ball_tree, n_neighbors=9, weights=uniform;, score=0.903 total time=   0.3s
+[CV 2/3] END algorithm=ball_tree, n_neighbors=9, weights=uniform;, score=0.898 total time=   0.3s
+[CV 3/3] END algorithm=ball_tree, n_neighbors=9, weights=uniform;, score=0.896 total time=   0.3s
+[CV 1/3] END algorithm=ball_tree, n_neighbors=9, weights=distance;, score=0.939 total time=   0.2s
+[CV 2/3] END algorithm=ball_tree, n_neighbors=9, weights=distance;, score=0.939 total time=   0.2s
+[CV 3/3] END algorithm=ball_tree, n_neighbors=9, weights=distance;, score=0.941 total time=   0.2s
+[CV 1/3] END algorithm=kd_tree, n_neighbors=3, weights=uniform;, score=0.954 total time=   0.1s
+[CV 2/3] END algorithm=kd_tree, n_neighbors=3, weights=uniform;, score=0.951 total time=   0.1s
+[CV 3/3] END algorithm=kd_tree, n_neighbors=3, weights=uniform;, score=0.948 total time=   0.1s
+[CV 1/3] END algorithm=kd_tree, n_neighbors=3, weights=distance;, score=0.963 total time=   0.1s
+[CV 2/3] END algorithm=kd_tree, n_neighbors=3, weights=distance;, score=0.961 total time=   0.1s
+[CV 3/3] END algorithm=kd_tree, n_neighbors=3, weights=distance;, score=0.960 total time=   0.1s
+[CV 1/3] END algorithm=kd_tree, n_neighbors=5, weights=uniform;, score=0.932 total time=   0.1s
+[CV 2/3] END algorithm=kd_tree, n_neighbors=5, weights=uniform;, score=0.933 total time=   0.1s
+[CV 3/3] END algorithm=kd_tree, n_neighbors=5, weights=uniform;, score=0.928 total time=   0.1s
+[CV 1/3] END algorithm=kd_tree, n_neighbors=5, weights=distance;, score=0.955 total time=   0.1s
+[CV 2/3] END algorithm=kd_tree, n_neighbors=5, weights=distance;, score=0.953 total time=   0.1s
+[CV 3/3] END algorithm=kd_tree, n_neighbors=5, weights=distance;, score=0.953 total time=   0.1s
+[CV 1/3] END algorithm=kd_tree, n_neighbors=9, weights=uniform;, score=0.903 total time=   0.2s
+[CV 2/3] END algorithm=kd_tree, n_neighbors=9, weights=uniform;, score=0.898 total time=   0.2s
+[CV 3/3] END algorithm=kd_tree, n_neighbors=9, weights=uniform;, score=0.896 total time=   0.2s
+[CV 1/3] END algorithm=kd_tree, n_neighbors=9, weights=distance;, score=0.939 total time=   0.1s
+[CV 2/3] END algorithm=kd_tree, n_neighbors=9, weights=distance;, score=0.939 total time=   0.1s
+[CV 3/3] END algorithm=kd_tree, n_neighbors=9, weights=distance;, score=0.941 total time=   0.1s
+[CV 1/3] END algorithm=brute, n_neighbors=3, weights=uniform;, score=0.954 total time=   0.0s
+[CV 2/3] END algorithm=brute, n_neighbors=3, weights=uniform;, score=0.951 total time=   0.0s
+[CV 3/3] END algorithm=brute, n_neighbors=3, weights=uniform;, score=0.948 total time=   0.0s
+[CV 1/3] END algorithm=brute, n_neighbors=3, weights=distance;, score=0.963 total time=   0.0s
+[CV 2/3] END algorithm=brute, n_neighbors=3, weights=distance;, score=0.961 total time=   0.0s
+[CV 3/3] END algorithm=brute, n_neighbors=3, weights=distance;, score=0.960 total time=   0.0s
+[CV 1/3] END algorithm=brute, n_neighbors=5, weights=uniform;, score=0.932 total time=   0.0s
+[CV 2/3] END algorithm=brute, n_neighbors=5, weights=uniform;, score=0.933 total time=   0.0s
+[CV 3/3] END algorithm=brute, n_neighbors=5, weights=uniform;, score=0.928 total time=   0.1s
+[CV 1/3] END algorithm=brute, n_neighbors=5, weights=distance;, score=0.955 total time=   0.1s
+[CV 2/3] END algorithm=brute, n_neighbors=5, weights=distance;, score=0.953 total time=   0.0s
+[CV 3/3] END algorithm=brute, n_neighbors=5, weights=distance;, score=0.953 total time=   0.0s
+[CV 1/3] END algorithm=brute, n_neighbors=9, weights=uniform;, score=0.903 total time=   0.1s
+[CV 2/3] END algorithm=brute, n_neighbors=9, weights=uniform;, score=0.898 total time=   0.1s
+[CV 3/3] END algorithm=brute, n_neighbors=9, weights=uniform;, score=0.896 total time=   0.1s
+[CV 1/3] END algorithm=brute, n_neighbors=9, weights=distance;, score=0.939 total time=   0.1s
+[CV 2/3] END algorithm=brute, n_neighbors=9, weights=distance;, score=0.939 total time=   0.1s
+[CV 3/3] END algorithm=brute, n_neighbors=9, weights=distance;, score=0.941 total time=   0.1s
+Fitting 3 folds for each of 18 candidates, totalling 54 fits
+[CV 1/3] END max_depth=10, max_features=sqrt, n_estimators=3;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=10, max_features=sqrt, n_estimators=3;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=10, max_features=sqrt, n_estimators=3;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=10, max_features=sqrt, n_estimators=5;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=10, max_features=sqrt, n_estimators=5;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=10, max_features=sqrt, n_estimators=5;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=10, max_features=sqrt, n_estimators=9;, score=nan total time=   0.1s
+[CV 2/3] END max_depth=10, max_features=sqrt, n_estimators=9;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=10, max_features=sqrt, n_estimators=9;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=10, max_features=log2, n_estimators=3;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=10, max_features=log2, n_estimators=3;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=10, max_features=log2, n_estimators=3;, score=nan total time=   0.0s
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py:982: UserWarning: Scoring failed. The score on this train-test partition for these parameters will be set to nan. Details: 
+Traceback (most recent call last):
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_validation.py", line 971, in _score
+    scores = scorer(estimator, X_test, y_test, **score_params)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/metrics/_scorer.py", line 455, in __call__
+    return estimator.score(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py", line 764, in score
+    return accuracy_score(y, self.predict(X), sample_weight=sample_weight)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 904, in predict
+    proba = self.predict_proba(X)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 957, in predict_proba
+    Parallel(n_jobs=n_jobs, verbose=self.verbose, require="sharedmem")(
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 731, in _accumulate_prediction
+    prediction = predict(X, check_input=False)
+  File "/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 1043, in predict_proba
+    proba = self.tree_.predict(X)
+  File "_tree.pyx", line 972, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 974, in sklearn.tree._tree.Tree.predict
+  File "_tree.pyx", line 1319, in sklearn.tree._tree.Tree._get_value_ndarray
+TypeError: Cannot convert numpy.ndarray to numpy.ndarray
+
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/model_selection/_search.py:1103: UserWarning: One or more of the test scores are non-finite: [nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan]
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py:376: InconsistentVersionWarning: Trying to unpickle estimator OneHotEncoder from version 1.7.2 when using version 1.5.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py:376: InconsistentVersionWarning: Trying to unpickle estimator OrdinalEncoder from version 1.7.2 when using version 1.5.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py:376: InconsistentVersionWarning: Trying to unpickle estimator PowerTransformer from version 1.7.2 when using version 1.5.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py:376: InconsistentVersionWarning: Trying to unpickle estimator Pipeline from version 1.7.2 when using version 1.5.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py:376: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.7.2 when using version 1.5.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py:376: InconsistentVersionWarning: Trying to unpickle estimator ColumnTransformer from version 1.7.2 when using version 1.5.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/opt/miniconda3/envs/visa/lib/python3.10/site-packages/sklearn/base.py:376: InconsistentVersionWarning: Trying to unpickle estimator KNeighborsClassifier from version 1.7.2 when using version 1.5.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+[CV 1/3] END max_depth=10, max_features=log2, n_estimators=5;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=10, max_features=log2, n_estimators=5;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=10, max_features=log2, n_estimators=5;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=10, max_features=log2, n_estimators=9;, score=nan total time=   0.1s
+[CV 2/3] END max_depth=10, max_features=log2, n_estimators=9;, score=nan total time=   0.1s
+[CV 3/3] END max_depth=10, max_features=log2, n_estimators=9;, score=nan total time=   0.1s
+[CV 1/3] END max_depth=15, max_features=sqrt, n_estimators=3;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=15, max_features=sqrt, n_estimators=3;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=15, max_features=sqrt, n_estimators=3;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=15, max_features=sqrt, n_estimators=5;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=15, max_features=sqrt, n_estimators=5;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=15, max_features=sqrt, n_estimators=5;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=15, max_features=sqrt, n_estimators=9;, score=nan total time=   0.1s
+[CV 2/3] END max_depth=15, max_features=sqrt, n_estimators=9;, score=nan total time=   0.1s
+[CV 3/3] END max_depth=15, max_features=sqrt, n_estimators=9;, score=nan total time=   0.1s
+[CV 1/3] END max_depth=15, max_features=log2, n_estimators=3;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=15, max_features=log2, n_estimators=3;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=15, max_features=log2, n_estimators=3;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=15, max_features=log2, n_estimators=5;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=15, max_features=log2, n_estimators=5;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=15, max_features=log2, n_estimators=5;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=15, max_features=log2, n_estimators=9;, score=nan total time=   0.1s
+[CV 2/3] END max_depth=15, max_features=log2, n_estimators=9;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=15, max_features=log2, n_estimators=9;, score=nan total time=   0.1s
+[CV 1/3] END max_depth=20, max_features=sqrt, n_estimators=3;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=20, max_features=sqrt, n_estimators=3;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=20, max_features=sqrt, n_estimators=3;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=20, max_features=sqrt, n_estimators=5;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=20, max_features=sqrt, n_estimators=5;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=20, max_features=sqrt, n_estimators=5;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=20, max_features=sqrt, n_estimators=9;, score=nan total time=   0.1s
+[CV 2/3] END max_depth=20, max_features=sqrt, n_estimators=9;, score=nan total time=   0.1s
+[CV 3/3] END max_depth=20, max_features=sqrt, n_estimators=9;, score=nan total time=   0.1s
+[CV 1/3] END max_depth=20, max_features=log2, n_estimators=3;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=20, max_features=log2, n_estimators=3;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=20, max_features=log2, n_estimators=3;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=20, max_features=log2, n_estimators=5;, score=nan total time=   0.0s
+[CV 2/3] END max_depth=20, max_features=log2, n_estimators=5;, score=nan total time=   0.0s
+[CV 3/3] END max_depth=20, max_features=log2, n_estimators=5;, score=nan total time=   0.0s
+[CV 1/3] END max_depth=20, max_features=log2, n_estimators=9;, score=nan total time=   0.1s
+[CV 2/3] END max_depth=20, max_features=log2, n_estimators=9;, score=nan total time=   0.1s
+[CV 3/3] END max_depth=20, max_features=log2, n_estimators=9;, score=nan total time=   0.1s
